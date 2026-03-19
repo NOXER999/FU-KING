@@ -1,6 +1,6 @@
 const os = require('os');
 
-const OWNER_UID = "1000XXXXXXXX"; // 👉 এখানে তোমার Facebook UID বসাও
+const OWNER_UID = "100026002182311"; // 👉 এখানে তোমার Facebook UID বসাও
 const OWNER_NAME = "TONMOY";
 
 function formatDuration(seconds) {
