@@ -35,7 +35,7 @@
     "enable": false,
     "whiteListIds": [
       "100026002182311",
-      "100026002182311"
+      "61596741490919"
     ],
     "notes": "if you enable this feature, only the ids in the whiteListIds list can use the bot"
   },
